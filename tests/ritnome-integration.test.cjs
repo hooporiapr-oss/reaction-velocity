@@ -1,4 +1,9 @@
 'use strict';
+// Run directly with one hub page (node tests/ritnome-integration.test.cjs reaction-velocity.html),
+// or with no argument (node --test tests/) to check every hub this repo serves, one after another.
+if(!process.argv[2]){const {execFileSync}=require('node:child_process');
+ for(const h of ['reaction-velocity.html','reaction-velocity-hub.html','mobile-hub.html'])execFileSync(process.execPath,[__filename,h],{stdio:'inherit'});
+ return;}
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),http=require('node:http'),crypto=require('node:crypto');
 const {chromium}=require('playwright');
 const root=process.cwd(),prefix='ritnome/v0.1.0-dev/',manifest=JSON.parse(fs.readFileSync(prefix+'manifest.json','utf8'));
