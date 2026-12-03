@@ -30,7 +30,7 @@
     'Moving target, colors flash to the Ritnome — tap ONLY on RED. 10 reds.':'Objetivo en movimiento, los colores cambian al ritmo del Ritnome — toca SOLO el ROJO. 10 rojos.',
     'Moving arrow, colors flash to the Ritnome — swipe ONLY the RED, the way it points. 10 reds.':'Flecha en movimiento, los colores cambian al ritmo del Ritnome — desliza SOLO la ROJA, hacia donde apunta. 10 rojos.',
     'Reaction Velocity · The 2-1-2 Zone':'Reaction Velocity · La zona 2-1-2',
-    'Cognitivo Gym · The 2-1-2 Zone':'Cognitivo Gym · La zona 2-1-2',
+    'Gostar Arcade · The 2-1-2 Zone':'Gostar Arcade · La zona 2-1-2',
     'Watch the chain light up inside the key — one ball per beat, at your speed — then repeat it back. Every round adds one more ball; one wrong tap ends the run.':
       'Mira la cadena encenderse dentro de la llave — un balón por pulso, a tu velocidad — y repítela. Cada ronda suma un balón; un toque equivocado termina la partida.',
     'Your best final score: ':'Tu mejor puntuación final: '
